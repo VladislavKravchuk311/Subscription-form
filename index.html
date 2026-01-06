@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Підписка</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container" id="formContainer">
+    <h2>Підписка на розсилку</h2>
+
+    <form id="subscribeForm">
+        <input 
+            type="email" 
+            id="emailInput" 
+            placeholder="Введіть email"
+        >
+        <p class="error" id="errorMessage"></p>
+
+        <button type="submit">Підписатися</button>
+    </form>
+</div>
+
+<dialog id="successDialog">
+    <h3>✅ Успішно!</h3>
+    <p>Ви підписались з email:</p>
+    <strong id="userEmail"></strong>
+    <br><br>
+    <button id="closeDialog">OK</button>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
